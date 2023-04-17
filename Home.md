@@ -8,8 +8,6 @@ Welcome to the modoc wiki!
 ## Documentation
 
 Full documentation will be developed as time and resources permit. Meanwhile, some tips:
-- You may edit the file 'globals.css' (found in the themes/modoc/css folder) to easily change the page width, base font-size, and typefaces.
-- Particularly useful for side menus and blocks: you may add the css class 'hide-overflow' to any block through the UI (see below). this will truncate the contents rather than having them bleed into the body of the next layout column to the right.
 - The easiest way to get rid of all the block borders is to set the block border color the same as the page background color.
 - The default block border width is one pixel. To change that, you may add the following css classes to any block through the admin UI (Configure Block | Style Settings | Style:Default -> Additional CSS Classes):
   - 'border-0' (no border)
@@ -19,6 +17,7 @@ Full documentation will be developed as time and resources permit. Meanwhile, so
   - 'border-7'
   - 'border-10' (10px)
   - combine any of the above with 'hide-overflow' (separated by a space)
+- particularly useful for side menus and blocks: you may add the css class 'hide-overflow' to any block through the ui (see below). this will truncate the contents rather than having them bleed into the body of the next layout column to the right.
 - The logo image is not scaled in css, thus it must be pre-scaled prior to uploading. I have found an image height of 75 to 125 pixels to work well. Here's my favorite resizing tool: https://onlinepngtools.com/resize-png
 
 ## Caveats
@@ -32,6 +31,7 @@ Full documentation will be developed as time and resources permit. Meanwhile, so
 - Implement color gradients for buttons and block backgrounds.
 - Continue the never-ending process of refining and cleaning up the css.
 - etc.
+
 
 ## Installation
 
